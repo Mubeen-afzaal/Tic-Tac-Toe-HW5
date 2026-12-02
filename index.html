@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Tic-Tac-Toe with BFS and DFS</title>
+</head>
+<body>
+<h1>Tic-Tac-Toe</h1>
+<p id="status">Press Start to play</p>
+<p id="score">X wins: 0 | O wins: 0 | Draws: 0</p>
+
+<table class="board">
+    <tr>
+        <td class="00"></td>
+        <td class="01"></td>
+        <td class="02"></td>
+    </tr>
+    <tr>
+        <td class="10"></td>
+        <td class="11"></td>
+        <td class="12"></td>
+    </tr>
+    <tr>
+        <td class="20"></td>
+        <td class="21"></td>
+        <td class="22"></td>
+    </tr>
+</table>
+
+<button class="strbtn">Start</button>
+<button class="restartbtn">Restart</button>
+<button id="resetScores">Reset Scores</button>
+<div>
+<button id="bfs">Run BFS</button>
+<button id="dfs">Run DFS</button>
+</div>
+<p id="result" aria-live="polite"></p>
+<script src="../testingbfsdfs.js"></script>
+<script src="index.js"></script>
+</body>
+</html>
