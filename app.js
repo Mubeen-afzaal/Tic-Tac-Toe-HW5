@@ -1,5 +1,3 @@
-// We need to create the factory that creates nodes.
-
 class Node {
   constructor(value) {
     this.value = value;
@@ -52,11 +50,6 @@ class BinaryTree {
 
 const newTree = new BinaryTree();
 
-// newTree.insert(1);
-// newTree.insert(2);
-// newTree.insert(2.5);
-// newTree.insert(3);
-
 const parent = new Node(1);
 
 const child1 = new Node(2);
@@ -87,31 +80,3 @@ function printTree(node) {
 }
 
 printTree(parent);
-
-// newTree.insert(4);
-// newTree.insert(5);
-// newTree.insert(6);
-
-// newTree.insert(0);
-// newTree.insert(-1);
-// newTree.insert(2);
-
-//console.log(newTree);
-
-//newTree.printtree();
-// const parent = new Node(1);
-// const child1 = new Node(2);
-
-// const child2 = new Node(3);
-
-// console.log(parent);
-// console.log(child1);
-// console.log(child2);
-
-// take parent object and assign children
-
-// parent.left = child1;
-
-// parent.right = child2;
-
-// console.log(parent);
