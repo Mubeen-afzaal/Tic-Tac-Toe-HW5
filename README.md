@@ -12,3 +12,5 @@ BFS basically visits the boards level by level, it startis with boards closest t
 
 Q2. Why does the code keep a visited Set, and what is stored in it?
 The visited Set prevents the same board from being processed more than once. It stores JSON strings representing the flat board arrays.
+
+"Open index.html in a web browser for the game to work."
