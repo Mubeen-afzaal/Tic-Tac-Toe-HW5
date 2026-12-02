@@ -68,7 +68,6 @@ startButton.addEventListener("click", function (e) {
 
   console.log("Game state initialized", data);
 
-  //
 });
 
 const htmlboard = document.getElementsByClassName("board")[0];
@@ -95,9 +94,3 @@ htmlboard.addEventListener("click", function f(e) {
   let col = +e.target.className.split("")[1];
   console.log("Current count: ", row === 0, col === 1);
 });
-
-// click to restart
-
-// click to start
-
-// between swap AI && a Live player
