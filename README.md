@@ -1,6 +1,6 @@
 CISC 3130 Homework 5 — Tic-Tac-Toe with BFS & DFS
 
-Three features
+Three features -->
 Feature 5: Scoreboard with Reset Scores.
 Feature 6: Highlight the winning line.
 Feature 8: Polish the page.
