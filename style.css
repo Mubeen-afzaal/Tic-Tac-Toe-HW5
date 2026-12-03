@@ -3,17 +3,16 @@ body {
   background-color: #cf2198;
   text-align: center;
   color: #eef2f7;
-  margin: 20px;
+  margin: 50px;
 }
 
 table {
-  border: 2px solid black;
-  margin: 20px;
-  table-layout: fixed;
+  border: 10px solid black;
+  margin: 50px;
 }
 
 td {
-  border: 12x solid black;
+  border: 10px solid black;
   width: 100px;
   height: 100px;
   font-size: 48px;
@@ -28,7 +27,7 @@ td.winning {
 
 button {
   padding: 10px 14px;
-  margin: 5px;
+  margin: 10px;
   border: 0;
   border-radius: 6px;
   background: #284b75;
